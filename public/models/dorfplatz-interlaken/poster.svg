@@ -1,0 +1,17 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#15120F"/>
+  <circle cx="1230" cy="236" r="310" fill="#5237FF" opacity="0.18"/>
+  <circle cx="430" cy="410" r="460" fill="#007A87" opacity="0.16"/>
+  <rect x="66" y="66" width="1468" height="768" rx="36" fill="url(#g1)"/>
+  <path d="M210 558C355 454 465 465 586 517C714 572 810 571 928 499C1064 416 1197 384 1390 470" stroke="#FFF8F2" stroke-opacity="0.48" stroke-width="22" stroke-linecap="round"/>
+  <path d="M210 618C377 534 508 548 640 594C790 646 920 630 1056 553C1180 483 1285 470 1390 508" stroke="#FFF8F2" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round"/>
+  <text x="130" y="728" fill="#FFF8F2" font-family="Arial, sans-serif" font-size="66" letter-spacing="10">DORFPLATZ INTERLAKEN</text>
+  <text x="130" y="790" fill="#D5B79D" font-family="Arial, sans-serif" font-size="26" letter-spacing="8">GAUSSIAN SPLAT SCENE</text>
+  <defs>
+    <linearGradient id="g1" x1="66" y1="66" x2="1480" y2="834" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#33261F"/>
+      <stop offset="0.48" stop-color="#171411"/>
+      <stop offset="1" stop-color="#6D4D36"/>
+    </linearGradient>
+  </defs>
+</svg>

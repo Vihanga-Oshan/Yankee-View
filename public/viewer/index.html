@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Berl View - 3D Model Viewer</title>
+    <link rel="stylesheet" href="/viewer/index.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+          "@sparkjsdev/spark": "https://sparkjs.dev/releases/spark/2.1.0/spark.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="viewer-shell">
+      <div class="viewer-poster" id="posterBackdrop" aria-hidden="true"></div>
+
+      <canvas id="viewerCanvas" class="viewer-canvas"></canvas>
+
+      <div class="viewer-hero-overlay" id="heroOverlay" aria-hidden="true">
+        <p class="viewer-hero-overlay__eyebrow">Guided Spatial Preview</p>
+        <p class="viewer-hero-overlay__title" id="heroPointLabel">Preparing first viewpoint</p>
+        <p class="viewer-hero-overlay__hint">Click scene to jump to the next camera angle</p>
+      </div>
+
+      <div class="viewer-hud">
+        <header class="viewer-card viewer-card--header">
+          <a class="viewer-link" href="/">Back to Berl View</a>
+          <div class="viewer-title-block">
+            <p class="viewer-eyebrow">Spark Viewer</p>
+            <h1 id="projectTitle">Loading scene...</h1>
+          </div>
+          <p class="viewer-subtitle" id="networkSummary">
+            Detecting the best quality for this device...
+          </p>
+        </header>
+
+        <section class="viewer-card viewer-card--status" id="statusCard">
+          <div class="status-topline">
+            <span class="status-label" id="statusLabel">Preparing viewer</span>
+            <span class="status-meta" id="statusMeta">0%</span>
+          </div>
+          <div
+            class="status-progress"
+            role="progressbar"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+            aria-labelledby="statusLabel"
+          >
+            <span id="progressFill"></span>
+          </div>
+          <p class="status-copy" id="statusCopy">
+            Loading the Gaussian splat scene with adaptive quality controls.
+          </p>
+          <button class="viewer-button viewer-button--primary is-hidden" id="loadButton" type="button">
+            Load 3D scene
+          </button>
+        </section>
+
+        <aside class="viewer-card viewer-card--controls">
+          <div class="chip-row">
+            <span class="viewer-chip" id="qualityChip">Quality: Auto</span>
+            <span class="viewer-chip" id="networkChip">Network: Unknown</span>
+          </div>
+
+          <div class="button-row">
+            <button class="viewer-button" data-quality="low" type="button">Low</button>
+            <button class="viewer-button" data-quality="auto" type="button">Auto</button>
+            <button class="viewer-button" data-quality="high" type="button">High</button>
+          </div>
+
+          <div class="button-row">
+            <button class="viewer-button" data-action="reset" type="button">Reset View</button>
+            <button class="viewer-button" data-action="reload" type="button">Reload Scene</button>
+          </div>
+
+          <p class="viewer-help">
+            Drag to look around, scroll to move, and use WASD plus Q/E for fly controls.
+          </p>
+        </aside>
+      </div>
+    </div>
+
+    <script type="module" src="/viewer/index.js"></script>
+  </body>
+</html>

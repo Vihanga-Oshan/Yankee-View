@@ -1,0 +1,21 @@
+<svg width="1800" height="1040" viewBox="0 0 1800 1040" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1800" height="1040" fill="#161210"/>
+  <rect x="118" y="144" width="1564" height="752" rx="32" fill="url(#room)"/>
+  <rect x="212" y="232" width="546" height="274" rx="26" fill="#2E211A"/>
+  <rect x="808" y="232" width="440" height="204" rx="26" fill="#211812"/>
+  <rect x="1300" y="248" width="224" height="522" rx="26" fill="#201611"/>
+  <rect x="214" y="560" width="1038" height="226" rx="28" fill="#1A1310"/>
+  <rect x="284" y="278" width="318" height="156" rx="18" fill="#7C5432" fill-opacity=".58"/>
+  <rect x="878" y="278" width="300" height="102" rx="16" fill="#E1C6A2" fill-opacity=".14"/>
+  <rect x="892" y="582" width="252" height="120" rx="18" fill="#221914"/>
+  <circle cx="1184" cy="674" r="88" fill="#F2D4A8" fill-opacity=".12"/>
+  <circle cx="402" cy="388" r="82" fill="#EAA24D" fill-opacity=".12"/>
+  <path d="M0 820C286 760 516 736 772 744C1016 752 1284 798 1800 874V1040H0V820Z" fill="#100D0B"/>
+  <defs>
+    <linearGradient id="room" x1="900" y1="144" x2="900" y2="896" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4E3424"/>
+      <stop offset=".45" stop-color="#251913"/>
+      <stop offset="1" stop-color="#120E0B"/>
+    </linearGradient>
+  </defs>
+</svg>

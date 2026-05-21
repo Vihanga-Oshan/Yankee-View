@@ -1,0 +1,25 @@
+<svg width="1800" height="1040" viewBox="0 0 1800 1040" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1800" height="1040" fill="#BECED3"/>
+  <path d="M0 0H1800V408C1636 460 1468 490 1298 488C1034 486 778 406 512 406C342 406 172 438 0 500V0Z" fill="url(#sky)"/>
+  <path d="M0 560C156 502 322 474 498 482C762 494 1012 612 1288 620C1460 626 1632 590 1800 530V1040H0V560Z" fill="url(#land)"/>
+  <path d="M0 674C168 620 316 608 454 632C616 660 756 744 926 768C1084 790 1248 754 1398 712C1548 670 1682 652 1800 674V1040H0V674Z" fill="url(#sand)"/>
+  <circle cx="332" cy="174" r="86" fill="#F6F4EE" fill-opacity=".62"/>
+  <path d="M228 532C308 500 380 486 448 494C560 506 660 566 790 594C938 624 1088 620 1214 584C1368 540 1490 472 1800 384V512C1654 576 1498 620 1336 640C1146 664 964 652 770 614C624 586 506 536 356 528C314 526 272 528 228 532Z" fill="#D8E1E2"/>
+  <defs>
+    <linearGradient id="sky" x1="900" y1="0" x2="900" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7E6ED"/>
+      <stop offset=".7" stop-color="#B5CDD6"/>
+      <stop offset="1" stop-color="#A6C0CA"/>
+    </linearGradient>
+    <linearGradient id="land" x1="900" y1="482" x2="900" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8EA28A"/>
+      <stop offset=".6" stop-color="#61755D"/>
+      <stop offset="1" stop-color="#43513F"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="900" y1="632" x2="900" y2="1040" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CDBBA0"/>
+      <stop offset=".65" stop-color="#B59E7E"/>
+      <stop offset="1" stop-color="#8F775A"/>
+    </linearGradient>
+  </defs>
+</svg>

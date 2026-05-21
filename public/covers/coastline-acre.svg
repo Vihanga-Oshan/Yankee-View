@@ -1,0 +1,16 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#DDE4DF"/>
+  <rect x="64" y="64" width="1072" height="1272" rx="44" fill="url(#g1)"/>
+  <path d="M0 820C162 702 318 656 470 682C612 706 718 788 852 794C980 800 1090 736 1200 640V1400H0V820Z" fill="#E6D0B6"/>
+  <path d="M0 914C150 790 274 730 420 744C596 760 704 930 890 934C1012 936 1114 882 1200 826V1400H0V914Z" fill="#B8C7BA"/>
+  <circle cx="332" cy="382" r="112" fill="#F6EFE6" fill-opacity="0.44"/>
+  <text x="190" y="1108" fill="#1E1D1A" font-family="Arial, sans-serif" font-size="44" letter-spacing="8">COASTLINE ACRE</text>
+  <text x="190" y="1164" fill="#565248" font-family="Arial, sans-serif" font-size="24" letter-spacing="6">LAND SURVEY SPLAT</text>
+  <defs>
+    <linearGradient id="g1" x1="110" y1="150" x2="1000" y2="1260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CFDDD2"/>
+      <stop offset="0.48" stop-color="#A8B7AA"/>
+      <stop offset="1" stop-color="#EBD7C5"/>
+    </linearGradient>
+  </defs>
+</svg>

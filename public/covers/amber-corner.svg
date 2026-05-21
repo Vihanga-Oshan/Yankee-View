@@ -1,0 +1,19 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#191612"/>
+  <rect x="64" y="64" width="1072" height="1272" rx="44" fill="url(#g1)"/>
+  <rect x="170" y="194" width="860" height="820" rx="26" fill="#281E17"/>
+  <rect x="230" y="262" width="420" height="390" rx="20" fill="#D39A56" fill-opacity="0.18"/>
+  <rect x="690" y="262" width="280" height="220" rx="20" fill="#F7E6D4" fill-opacity="0.12"/>
+  <rect x="690" y="526" width="280" height="126" rx="20" fill="#F7E6D4" fill-opacity="0.08"/>
+  <rect x="230" y="706" width="740" height="230" rx="24" fill="#150F0B"/>
+  <circle cx="862" cy="886" r="78" fill="#FFDBB0" fill-opacity="0.14"/>
+  <text x="210" y="1108" fill="#FFF8F2" font-family="Arial, sans-serif" font-size="44" letter-spacing="8">AMBER CORNER</text>
+  <text x="210" y="1164" fill="#E2C39D" font-family="Arial, sans-serif" font-size="24" letter-spacing="6">CAFE SPACE SPLAT</text>
+  <defs>
+    <linearGradient id="g1" x1="120" y1="118" x2="1018" y2="1242" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#483021"/>
+      <stop offset="0.5" stop-color="#1B1510"/>
+      <stop offset="1" stop-color="#8B5F38"/>
+    </linearGradient>
+  </defs>
+</svg>

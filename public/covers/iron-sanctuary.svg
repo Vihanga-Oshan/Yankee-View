@@ -1,0 +1,18 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#11100D"/>
+  <rect x="64" y="64" width="1072" height="1272" rx="44" fill="url(#g1)"/>
+  <rect x="160" y="208" width="880" height="736" rx="30" fill="rgba(17,16,13,0.34)"/>
+  <rect x="220" y="280" width="226" height="552" rx="22" fill="#1E1B17"/>
+  <rect x="490" y="280" width="226" height="552" rx="22" fill="#26211A"/>
+  <rect x="760" y="280" width="220" height="552" rx="22" fill="#1B1814"/>
+  <rect x="220" y="926" width="760" height="120" rx="24" fill="#F2E8DA" fill-opacity="0.12"/>
+  <text x="220" y="1108" fill="#FFF8F2" font-family="Arial, sans-serif" font-size="44" letter-spacing="8">IRON SANCTUARY</text>
+  <text x="220" y="1164" fill="#D3C0AA" font-family="Arial, sans-serif" font-size="24" letter-spacing="6">GYM INTERIOR SPLAT</text>
+  <defs>
+    <linearGradient id="g1" x1="160" y1="110" x2="1022" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B2A20"/>
+      <stop offset="0.45" stop-color="#181612"/>
+      <stop offset="1" stop-color="#5D4638"/>
+    </linearGradient>
+  </defs>
+</svg>
